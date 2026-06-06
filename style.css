@@ -1,0 +1,268 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Full page background */
+body{
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-image: url("back.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    min-width: 100vh;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Main card */
+.container{
+    width: 700px;
+    padding: 30px;
+
+    background-color: rgba(247, 182, 154, 0.85);
+
+        backdrop-filter: blur(1px);
+
+   
+    border-radius: 20px;
+
+    box-shadow: 0 8px 25px rgba(18, 18, 18, 0.2);
+
+    text-align: center;
+}
+
+/* Heading */
+h1{
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+/* Input section */
+.input-section{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* Input */
+#taskInput{
+    flex: 1;
+    padding: 15px;
+
+    font-size: 1.2rem;
+
+    border: 2px solid #ccc;
+    border-radius: 10px;
+}
+
+/* Add button */
+#addBtn{
+    padding: 15px 20px;
+
+    border: none;
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-size: 1rem;
+    font-weight: bold;
+
+    transition: 0.3s;
+
+    
+    background: linear-gradient(45deg, #ebc172, #e87a59);
+    color: white;
+
+
+}
+
+#addBtn:hover{
+    transform: scale(1.05);
+}
+
+#clearAllBtn{
+    padding: 15px 20px;
+
+    border: none;
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-size: 1rem;
+    font-weight: bold;
+
+    transition: 0.3s;
+
+    
+    background: linear-gradient(45deg, #ebc172, #e87a59);
+    color: white;
+
+
+}
+
+#clearAllBtn:hover{
+    transform: scale(1.05);
+}
+
+/* Task list */
+#taskList{
+    list-style: none;
+}
+
+/* Each task card */
+li{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin: 12px 0;
+    padding: 15px;
+
+    background-color: white;
+
+    border-radius: 12px;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+
+
+    animation: fadeIn 0.3s ease-in;
+
+
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+
+}
+
+/* Task text */
+li span{
+    flex: 1;
+    text-align: left;
+    font-size: 1.2rem;
+}
+
+/* Complete button */
+.complete-btn{
+    margin-left: 10px;
+
+    padding: 8px 12px;
+
+    border: none;
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.complete-btn:hover{
+    transform: scale(1.05);
+}
+
+/* Delete button */
+.delete-btn{
+    margin-left: 10px;
+
+    padding: 8px 12px;
+
+    border: none;
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    color: white;
+    background-color: crimson;
+
+    transition: 0.3s;
+}
+
+.delete-btn:hover{
+    background-color: darkred;
+    transform: scale(1.05);
+}
+
+/* Completed task */
+.completed{
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+#emptyMessage{
+    margin-top: 20px;
+    font-size: 1.2rem;
+    font-style: italic;
+    opacity: 0.7;
+}
+
+small{
+    font-size: 0.8rem;
+    opacity: 0.7;
+}
+
+.edit-btn{
+    margin-left: 10px;
+
+    padding: 8px 12px;
+
+    border: none;
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    background-color: rgb(174, 232, 248);
+}
+
+.edit-btn:hover{
+    transform: scale(1.05);
+}
+
+.dark-mode{
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.dark-mode input{
+    background-color: #333;
+    color: white;
+}
+
+.dark-mode li{
+    background-color: #444;
+}
+
+.dark-mode button{
+    background-color: #666;
+    color: white;
+}
+
+#darkModeBtn{
+    background-color: #ffffff;
+    border-radius: 5rem;
+    padding: 3px 3px;
+    color: black;
+}
+#searchInput{
+    border-radius: 2rem;
+    padding: 3px 3px;
+    
+}
